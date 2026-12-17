@@ -1,0 +1,70 @@
+{
+  "entries": [
+    {
+      "date": "2026-12-10",
+      "mood": 5,
+      "energy": 4,
+      "sensory": 8,
+      "sleep_hours": 6.0,
+      "tags": [
+        "office",
+        "noise"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "mood": 6.5,
+      "energy": 6,
+      "sensory": 5,
+      "sleep_hours": 7.0,
+      "tags": [
+        "home",
+        "walk"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "mood": 4.5,
+      "energy": 3,
+      "sensory": 9,
+      "sleep_hours": 5.5,
+      "tags": [
+        "office",
+        "meeting"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "mood": 7,
+      "energy": 7,
+      "sensory": 3,
+      "sleep_hours": 8.0,
+      "tags": [
+        "home",
+        "drawing"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "mood": 6,
+      "energy": 5,
+      "sensory": 6,
+      "sleep_hours": 7.0,
+      "tags": [
+        "walk",
+        "friends"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "mood": 7.5,
+      "energy": 8,
+      "sensory": 4,
+      "sleep_hours": 7.5,
+      "tags": [
+        "home",
+        "drawing"
+      ]
+    }
+  ]
+}
